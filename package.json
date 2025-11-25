@@ -1,0 +1,16 @@
+{
+  "name": "playwright_learning",
+  "version": "1.0.0",
+  "description": "learning playwright",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [
+    "testing"
+  ],
+  "author": "Ravi Raj",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1"
+  }
+}
